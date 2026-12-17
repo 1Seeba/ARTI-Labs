@@ -1,0 +1,13 @@
+
+.venv/
+__pycache__/
+logs/
+kaggle.json
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+*.zip
+*.mp4
+*.wav
+*.pt
+*.pth
